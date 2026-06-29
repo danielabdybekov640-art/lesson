@@ -1,0 +1,56 @@
+body{ background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+header{color: white;
+    height: 100px;
+    width: 90%;
+    display: grid;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 900;
+    grid-template-columns: 50% 50%;
+
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+
+main{
+    width: 90%;
+}
+
+}
+li{
+    list-style: none;
+    font-size: 1.5;
+}
+.hero_page{
+    width: 90%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+
+}
+
+
+.hero_page h1{
+    width: 90%;
+    font-size: 8rem;
+    font-weight: 200;
+    
+    
+
+}
+.image{
+    position: absolute;
+    right: 150px;
+    top: 180px;
+}
+img{
+    width: 250px;
+    height: 250px;
+}
